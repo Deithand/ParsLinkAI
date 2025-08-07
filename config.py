@@ -12,10 +12,11 @@ class Config:
         self.config_file = Path.home() / '.parslinkai' / 'config.json'
         self.default_config = {
             'api_key': '',
-            'model': 'gemini-pro',
+            'model': 'gemini-2.5-pro',
             'available_models': [
-                'gemini-pro',
-                'gemini-2.0-flash-exp'
+                'gemini-2.5-pro',
+                'gemini-2.5-flash',
+                'gemini-2.5-flash-lite'
             ]
         }
         self.load_config()
